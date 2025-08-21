@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Student Detail</title></head>
+<body>
+  <h1>{{ student.name }}</h1>
+  <p><strong>Roll No:</strong> {{ student.roll_no }}</p>
+  <p><strong>Email:</strong> {{ student.email }}</p>
+  <p><strong>Department:</strong> {{ student.get_department_display }}</p>
+  <p><strong>Admission Date:</strong> {{ student.admission_date }}</p>
+  <p><strong>Bio:</strong> {{ student.bio }}</p>
+  <a href="{% url 'all_students' %}">Back</a>
+</body>
+</html>

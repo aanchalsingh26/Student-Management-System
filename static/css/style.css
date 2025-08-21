@@ -1,0 +1,68 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #343a40;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.add-student {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: white;
+    background-color: #007bff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.add-student:hover {
+    background-color: #0056b3;
+}
+
+.student-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.student-item {
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.student-link {
+    color: #007bff;
+    font-weight: 500;
+}
+
+.delete-link {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.delete-link:hover {
+    color: #a71d2a;
+}
+input, select {
+    height: 45px;
+    border-radius: 5px !important;
+}
+
+.form-label {
+    font-weight: 500;
+}
